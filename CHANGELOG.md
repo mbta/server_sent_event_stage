@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.2
+
+- Bump the minimum supported Elixir version to 1.17
+- Bump the minimum supported Erlang version to 27
+
 ## 1.3.0
 
 - Bump the minimum supported Elixir version to 1.15
