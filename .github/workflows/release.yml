@@ -14,7 +14,7 @@ permissions: {}
 jobs:
   publish:
     name: Publish to Hex.pm
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     permissions:
       contents: read # Needed to check out code
     steps:
